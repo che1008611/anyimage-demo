@@ -1,5 +1,7 @@
 # anyimage 立绘转 3D 卡片 / 浮雕 Demo
 
+<img src="examples/readme-preview.webp" alt="AnyImage 抠像演示" width="100%">
+
 把一张 2D 立绘转成 Blender 里的 3D 卡片或浮雕效果，配合自动抠图与深度分层。
 
 ## 文件
