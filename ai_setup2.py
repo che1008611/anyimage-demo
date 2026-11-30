@@ -1,9 +1,10 @@
+import os
 import time
 import traceback
 
 import bpy
 
-LOG = "D:/数据opencode/projects/anyimage-demo/ai_setup2.log"
+LOG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ai_setup2.log")
 
 
 def log(*a):
