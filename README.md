@@ -30,6 +30,9 @@
 - 只保留 Python 脚本和少量结果图；`.blend`、日志不随仓库分发。
 - 原项目依赖的 ComfyUI / 模型未包含，请按需自行部署。
 
+## 📥 成片下载
+
+成片已发布到 [Release v1.0.0](https://github.com/che1008611/anyimage-demo/releases/tag/v1.0.0)。
 ## 许可证
 
 脚本采用 MIT License，见 `LICENSE`。立绘与图片素材版权归原作者。
